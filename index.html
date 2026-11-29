@@ -133,50 +133,48 @@
       <div class="mono">Nov 2026<br>Python · LLM agents</div>
       <div>
         <h3>LLM research agent for alpha-factor mining</h3>
-        <div class="role">RD-Agent-style loop rebuilt from scratch on point-in-time CSI 300 data, with a locked test period</div>
+        <div class="role">QuantaAlpha-style mining loop rebuilt from scratch on 2014–2026 A-share data, with a locked 2022–2025 test period</div>
         <figure class="project-fig chart-fig">
-<svg class="chart" viewBox="0 0 760 204" role="img" aria-label="FAgent test-period results"><title>FAgent test-period results</title><desc>Test-period IC and annualised excess return after costs, averaged over five model seeds, for four factor libraries: Alpha20 (start): IC 0.031, return 3.3%; Random search: IC 0.030, return 3.6%; FAgent (LLM): IC 0.034, return 4.8%; Alpha158 (Qlib): IC 0.048, return 10.8%</desc>
-<text class="tick head" x="150.0" y="24">Test IC</text>
-<text class="lab " x="138" y="56" text-anchor="end">Alpha20 (start)</text>
-<rect class="bar c-muted" x="150.0" y="44" width="116.1" height="18" rx="1"/>
-<line class="err" x1="263.1" x2="269.1" y1="53" y2="53"/>
-<text class="val" x="275.1" y="57">0.031</text>
-<text class="lab " x="138" y="96" text-anchor="end">Random search</text>
-<rect class="bar c-short" x="150.0" y="84" width="112.9" height="18" rx="1"/>
-<line class="err" x1="258.5" x2="267.2" y1="93" y2="93"/>
-<text class="val" x="273.2" y="97">0.030</text>
-<text class="lab bold" x="138" y="136" text-anchor="end">FAgent (LLM)</text>
-<rect class="bar c-acc" x="150.0" y="124" width="128.1" height="18" rx="1"/>
-<line class="err" x1="271.3" x2="284.8" y1="133" y2="133"/>
-<text class="val" x="290.8" y="137">0.034</text>
-<text class="lab " x="138" y="176" text-anchor="end">Alpha158 (Qlib)</text>
-<rect class="bar c-long" x="150.0" y="164" width="181.7" height="18" rx="1"/>
-<line class="err" x1="325.6" x2="337.8" y1="173" y2="173"/>
-<text class="val" x="343.8" y="177">0.048</text>
+<svg class="chart" viewBox="0 0 760 204" role="img" aria-label="FAgent test-period results"><title>FAgent test-period results</title><desc>Test-period annualised excess return after costs, LightGBM, 1-day label, mean of five seeds. CSI 300: Alpha158 (Qlib): 2.5%; + Random search: 4.3%; + Genetic prog.: 1.7%; + FAgent (LLM): 5.9%. CSI 1000: Alpha158 (Qlib): 13.9%; + Genetic prog.: 14.9%; + FAgent (LLM): 15.3%.</desc>
+<text class="tick head" x="150.0" y="24">CSI 300 · test excess return / yr</text>
+<text class="lab " x="138" y="56" text-anchor="end">Alpha158 (Qlib)</text>
+<text class="lab " x="138" y="96" text-anchor="end">+ Random search</text>
+<text class="lab " x="138" y="136" text-anchor="end">+ Genetic prog.</text>
+<text class="lab bold" x="138" y="176" text-anchor="end">+ FAgent (LLM)</text>
+<rect class="bar c-muted" x="150.0" y="44" width="77.4" height="18" rx="1"/>
+<line class="err" x1="208.8" x2="245.9" y1="53" y2="53"/>
+<text class="val" x="251.9" y="57">2.5%</text>
+<rect class="bar c-short" x="150.0" y="84" width="134.9" height="18" rx="1"/>
+<line class="err" x1="247.0" x2="322.8" y1="93" y2="93"/>
+<text class="val" x="328.8" y="97">4.3%</text>
+<rect class="bar c-long" x="150.0" y="124" width="53.7" height="18" rx="1"/>
+<line class="err" x1="176.8" x2="230.6" y1="133" y2="133"/>
+<text class="val" x="236.6" y="137">1.7%</text>
+<rect class="bar c-acc" x="150.0" y="164" width="184.3" height="18" rx="1"/>
+<line class="err" x1="311.4" x2="357.2" y1="173" y2="173"/>
+<text class="val" x="363.2" y="177">5.9%</text>
 <line class="axisline" x1="150.0" x2="150.0" y1="40" y2="200"/>
-<text class="tick head" x="475.0" y="24">Test excess return / yr, after costs</text>
-<rect class="bar c-muted" x="475.0" y="44" width="52.6" height="18" rx="1"/>
-<line class="err" x1="508.9" x2="546.4" y1="53" y2="53"/>
-<text class="val" x="552.4" y="57">3.3%</text>
-<rect class="bar c-short" x="475.0" y="84" width="57.2" height="18" rx="1"/>
-<line class="err" x1="502.4" x2="562.0" y1="93" y2="93"/>
-<text class="val" x="568.0" y="97">3.6%</text>
-<rect class="bar c-acc" x="475.0" y="124" width="77.6" height="18" rx="1"/>
-<line class="err" x1="524.3" x2="580.8" y1="133" y2="133"/>
-<text class="val" x="586.8" y="137">4.8%</text>
-<rect class="bar c-long" x="475.0" y="164" width="174.0" height="18" rx="1"/>
-<line class="err" x1="612.5" x2="685.4" y1="173" y2="173"/>
-<text class="val" x="691.4" y="177">10.8%</text>
+<text class="tick head" x="475.0" y="24">CSI 1000 · test excess return / yr</text>
+<rect class="bar c-muted" x="475.0" y="44" width="187.5" height="18" rx="1"/>
+<line class="err" x1="647.0" x2="678.1" y1="53" y2="53"/>
+<text class="val" x="684.1" y="57">13.9%</text>
+<text class="val c-muted" x="481.0" y="97">not run</text>
+<rect class="bar c-long" x="475.0" y="124" width="201.1" height="18" rx="1"/>
+<line class="err" x1="664.0" x2="688.1" y1="133" y2="133"/>
+<text class="val" x="694.1" y="137">14.9%</text>
+<rect class="bar c-acc" x="475.0" y="164" width="206.7" height="18" rx="1"/>
+<line class="err" x1="671.7" x2="691.8" y1="173" y2="173"/>
+<text class="val" x="697.8" y="177">15.3%</text>
 <line class="axisline" x1="475.0" x2="475.0" y1="40" y2="200"/>
 </svg>
-        <figcaption>Test period Jan 2017 – Jul 2020, never seen during the search. Bars: mean of 5 model seeds; whiskers: ±1 s.d.</figcaption>
+        <figcaption>Test period Jan 2022 – Dec 2025, never seen during the search. LightGBM on Alpha158 plus each method's factors, 1-day label, top-50 portfolio after costs. Bars: mean of 5 model seeds; whiskers: ±1 s.d.</figcaption>
         </figure>
         <ul>
-          <li>An LLM proposes a hypothesis and formulaic factors each round; the code parses them in a whitelisted expression language that cannot look ahead, trains LightGBM and backtests a top-50 portfolio with A-share frictions, then feeds validation results back. The agent keeps its own research notes between rounds.</li>
-          <li>Rebuilt Qlib's Alpha158 pipeline independently and checked it against Qlib itself: 127 of 157 features match value-for-value and backtest daily returns correlate <b>0.9998</b>. Unlike RD-Agent's default loop, the agent never sees the 2017–2020 test period.</li>
-          <li>Against a random search of the same size, the agent's factors kept their train-to-test IC sign <b>85% vs 68%</b> of the time and lifted test IC from 0.031 to 0.034. The library still falls short of the 157 hand-designed Alpha158 features, and most validation gains did not carry over to the test period.</li>
+          <li>Each round an LLM plans research directions and writes formulaic factors in a whitelisted expression language that cannot look ahead. Candidates are screened on 2019–2021 only: IC, sign stability, a long-side return check and a cap on near-duplicate factor families. Accepted factors join a library that is evaluated once on the locked test period.</li>
+          <li>Re-implemented QuantaAlpha's evaluation protocol without Qlib and matched its reported CSI 300 results: IC <b>0.051 vs 0.047</b>, excess return <b>5.9% vs 4.7%</b> a year, IR 0.80 vs 0.65.</li>
+          <li>Equal-budget comparison over 2 universes × 2 horizons × 3 models (LightGBM, Ridge, Lasso). On CSI 300, Alpha158 + LLM factors is best in all 6 cells (5.9% vs 4.3% for random search and 1.7% for genetic programming). On CSI 1000, alpha is far larger (Alpha158 alone 13.9%), but genetic programming matches the LLM (14.9% vs 15.3%) and wins 5 of 6 cells: LLM priors pay off where signals are scarce.</li>
         </ul>
-        <ul class="chips"><li>LLM agents</li><li>LightGBM</li><li>pandas</li><li>pytest + CI</li></ul>
+        <ul class="chips"><li>LLM agents</li><li>Genetic programming</li><li>LightGBM</li><li>pandas</li><li>pytest + CI</li></ul>
         <a class="link" href="https://github.com/MXGao-A/FAgent">Code, prompts and every model reply on GitHub →</a>
       </div>
     </div>

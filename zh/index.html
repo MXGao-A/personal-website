@@ -134,50 +134,48 @@
       <div class="mono">2026.11<br>Python · LLM 智能体</div>
       <div>
         <h3>用 LLM 智能体挖掘 alpha 因子</h3>
-        <div class="role">从零复现 RD-Agent 式的研究闭环，沪深 300 point-in-time 数据，测试期全程封存</div>
+        <div class="role">参照 QuantaAlpha 从零搭建的因子挖掘闭环，2014–2026 年 A 股数据，2022–2025 年测试期全程封存</div>
         <figure class="project-fig chart-fig">
-<svg class="chart" viewBox="0 0 760 204" role="img" aria-label="FAgent 测试期结果"><title>FAgent 测试期结果</title><desc>四个因子库在测试期的 IC 和扣费后年化超额（5 个随机种子平均）：Alpha20（初始）：IC 0.031，收益 3.3%；随机搜索：IC 0.030，收益 3.6%；FAgent（LLM）：IC 0.034，收益 4.8%；Alpha158（Qlib）：IC 0.048，收益 10.8%</desc>
-<text class="tick head" x="150.0" y="24">测试期 IC</text>
-<text class="lab " x="138" y="56" text-anchor="end">Alpha20（初始）</text>
-<rect class="bar c-muted" x="150.0" y="44" width="116.1" height="18" rx="1"/>
-<line class="err" x1="263.1" x2="269.1" y1="53" y2="53"/>
-<text class="val" x="275.1" y="57">0.031</text>
-<text class="lab " x="138" y="96" text-anchor="end">随机搜索</text>
-<rect class="bar c-short" x="150.0" y="84" width="112.9" height="18" rx="1"/>
-<line class="err" x1="258.5" x2="267.2" y1="93" y2="93"/>
-<text class="val" x="273.2" y="97">0.030</text>
-<text class="lab bold" x="138" y="136" text-anchor="end">FAgent (LLM)</text>
-<rect class="bar c-acc" x="150.0" y="124" width="128.1" height="18" rx="1"/>
-<line class="err" x1="271.3" x2="284.8" y1="133" y2="133"/>
-<text class="val" x="290.8" y="137">0.034</text>
-<text class="lab " x="138" y="176" text-anchor="end">Alpha158 (Qlib)</text>
-<rect class="bar c-long" x="150.0" y="164" width="181.7" height="18" rx="1"/>
-<line class="err" x1="325.6" x2="337.8" y1="173" y2="173"/>
-<text class="val" x="343.8" y="177">0.048</text>
+<svg class="chart" viewBox="0 0 760 204" role="img" aria-label="FAgent 测试期结果"><title>FAgent 测试期结果</title><desc>测试期扣费后年化超额（LightGBM，1 日标签，5 个随机种子平均）。沪深 300：Alpha158 (Qlib)：2.5%；+ 随机搜索：4.3%；+ 遗传规划：1.7%；+ FAgent (LLM)：5.9%。中证 1000：Alpha158 (Qlib)：13.9%；+ 遗传规划：14.9%；+ FAgent (LLM)：15.3%。</desc>
+<text class="tick head" x="150.0" y="24">沪深 300 · 测试期年化超额</text>
+<text class="lab " x="138" y="56" text-anchor="end">Alpha158 (Qlib)</text>
+<text class="lab " x="138" y="96" text-anchor="end">+ 随机搜索</text>
+<text class="lab " x="138" y="136" text-anchor="end">+ 遗传规划</text>
+<text class="lab bold" x="138" y="176" text-anchor="end">+ FAgent (LLM)</text>
+<rect class="bar c-muted" x="150.0" y="44" width="77.4" height="18" rx="1"/>
+<line class="err" x1="208.8" x2="245.9" y1="53" y2="53"/>
+<text class="val" x="251.9" y="57">2.5%</text>
+<rect class="bar c-short" x="150.0" y="84" width="134.9" height="18" rx="1"/>
+<line class="err" x1="247.0" x2="322.8" y1="93" y2="93"/>
+<text class="val" x="328.8" y="97">4.3%</text>
+<rect class="bar c-long" x="150.0" y="124" width="53.7" height="18" rx="1"/>
+<line class="err" x1="176.8" x2="230.6" y1="133" y2="133"/>
+<text class="val" x="236.6" y="137">1.7%</text>
+<rect class="bar c-acc" x="150.0" y="164" width="184.3" height="18" rx="1"/>
+<line class="err" x1="311.4" x2="357.2" y1="173" y2="173"/>
+<text class="val" x="363.2" y="177">5.9%</text>
 <line class="axisline" x1="150.0" x2="150.0" y1="40" y2="200"/>
-<text class="tick head" x="475.0" y="24">测试期扣费后年化超额</text>
-<rect class="bar c-muted" x="475.0" y="44" width="52.6" height="18" rx="1"/>
-<line class="err" x1="508.9" x2="546.4" y1="53" y2="53"/>
-<text class="val" x="552.4" y="57">3.3%</text>
-<rect class="bar c-short" x="475.0" y="84" width="57.2" height="18" rx="1"/>
-<line class="err" x1="502.4" x2="562.0" y1="93" y2="93"/>
-<text class="val" x="568.0" y="97">3.6%</text>
-<rect class="bar c-acc" x="475.0" y="124" width="77.6" height="18" rx="1"/>
-<line class="err" x1="524.3" x2="580.8" y1="133" y2="133"/>
-<text class="val" x="586.8" y="137">4.8%</text>
-<rect class="bar c-long" x="475.0" y="164" width="174.0" height="18" rx="1"/>
-<line class="err" x1="612.5" x2="685.4" y1="173" y2="173"/>
-<text class="val" x="691.4" y="177">10.8%</text>
+<text class="tick head" x="475.0" y="24">中证 1000 · 测试期年化超额</text>
+<rect class="bar c-muted" x="475.0" y="44" width="187.5" height="18" rx="1"/>
+<line class="err" x1="647.0" x2="678.1" y1="53" y2="53"/>
+<text class="val" x="684.1" y="57">13.9%</text>
+<text class="val c-muted" x="481.0" y="97">未运行</text>
+<rect class="bar c-long" x="475.0" y="124" width="201.1" height="18" rx="1"/>
+<line class="err" x1="664.0" x2="688.1" y1="133" y2="133"/>
+<text class="val" x="694.1" y="137">14.9%</text>
+<rect class="bar c-acc" x="475.0" y="164" width="206.7" height="18" rx="1"/>
+<line class="err" x1="671.7" x2="691.8" y1="173" y2="173"/>
+<text class="val" x="697.8" y="177">15.3%</text>
 <line class="axisline" x1="475.0" x2="475.0" y1="40" y2="200"/>
 </svg>
-        <figcaption>测试期为 2017 年 1 月至 2020 年 7 月，搜索全程没碰过这段数据。柱高为 5 个随机种子的均值，误差线为 ±1 标准差。</figcaption>
+        <figcaption>测试期为 2022 年 1 月至 2025 年 12 月，搜索全程没碰过这段数据。在 Alpha158 上叠加各方法挖出的因子，LightGBM，1 日标签，扣费后的 top-50 组合。柱高为 5 个随机种子的均值，误差线为 ±1 标准差。</figcaption>
         </figure>
         <ul>
-          <li>每一轮由 LLM 提出假设、写出公式因子。因子用白名单表达式语言解析，语法上就写不出未来函数；然后训练 LightGBM，按 A 股的交易限制和成本回测 top-50 组合，把验证集结果反馈回去。智能体会自己记研究笔记，跨轮次保留。</li>
-          <li>独立复现 Qlib 的 Alpha158 流程，和 Qlib 逐值对账：157 个特征里 127 个完全一致，回测日收益相关系数 <b>0.9998</b>。和 RD-Agent 默认流程不同，智能体从头到尾看不到 2017–2020 年的测试期。</li>
-          <li>和同等规模的随机搜索比，智能体挖出的因子从训练期到测试期 IC 方向不变的比例是 <b>85% 对 68%</b>，测试期 IC 从 0.031 提到 0.034。但整体还是不如 157 个人工设计的 Alpha158 特征，验证集上的提升到测试期大多消失。</li>
+          <li>每一轮由 LLM 规划研究方向、写出公式因子。因子用白名单表达式语言解析，语法上就写不出未来函数。候选因子只用 2019–2021 年筛选：看 IC、方向是否稳定、多头端能否赚钱，并限制同类因子的数量。入库的因子组成因子库，最后在封存的测试期上只评估一次。</li>
+          <li>不依赖 Qlib，独立复现 QuantaAlpha 的评估流程，沪深 300 上的结果和论文对得上：IC <b>0.051 对 0.047</b>，年化超额 <b>5.9% 对 4.7%</b>，信息比率 0.80 对 0.65。</li>
+          <li>同等预算下，在 2 个股票池 × 2 个预测周期 × 3 种模型（LightGBM、Ridge、Lasso）上对比。沪深 300 上，Alpha158 + LLM 因子在 6 个组合里全部第一（5.9%，随机搜索 4.3%，遗传规划 1.7%）。中证 1000 上超额大得多（Alpha158 单独就有 13.9%），但遗传规划和 LLM 打平（14.9% 对 15.3%），6 个组合里赢了 5 个：信号越稀少，LLM 的经济先验越有用。</li>
         </ul>
-        <ul class="chips"><li>LLM 智能体</li><li>LightGBM</li><li>pandas</li><li>pytest + CI</li></ul>
+        <ul class="chips"><li>LLM 智能体</li><li>遗传规划</li><li>LightGBM</li><li>pandas</li><li>pytest + CI</li></ul>
         <a class="link" href="https://github.com/MXGao-A/FAgent">代码、提示词和全部模型输出（GitHub）→</a>
       </div>
     </div>
