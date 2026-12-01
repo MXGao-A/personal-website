@@ -160,9 +160,9 @@
         <h3>Shanghai Elyon Asset Management Fund</h3>
         <div class="role">Quantitative Research Intern</div>
         <ul>
-          <li>Reconstructed orders from tick-by-tick trades by merging fills on order IDs, then built institutional-flow factors from order size, execution duration and aggressor side. The best factor earned <b>4.7% average weekly Rank IC</b> and entered the firm's production factor pool.</li>
-          <li>Trained a 1D-CNN with temporal attention to predict 5-day stock returns from multi-day factor sequences.</li>
-          <li>Turned the forecasts into an equal-weight top-5% portfolio with five staggered five-day tranches: <b>2.5 Sharpe</b> and 5.2 Calmar in the 2024–2025 out-of-sample backtest.</li>
+          <li>Designed and compared hybrid deep-learning architectures for A-share return forecasting (depthwise temporal convolutions, RoPE attention, Conformer convolution modules, gated feed-forward networks) on 1,400+ alpha features and 4.1M training samples.</li>
+          <li>Ran systematic architecture, feature-selection (1,400+ vs. 442 factors) and hyperparameter experiments, choosing checkpoints by portfolio Sharpe rather than validation loss; the top-5% strategy reached a backtested Sharpe of about <b>2.5</b> (CSI 1000-hedged) on the model-selection period.</li>
+          <li>Built an automated 7-GPU research pipeline on the firm's training and backtesting tools: parallel hyperparameter search, checkpoint monitoring, inference and portfolio backtests at 7 stock-selection thresholds.</li>
         </ul>
       </div>
     </div>
